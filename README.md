@@ -62,10 +62,12 @@ Files
 
 Deployed on Render using `render.yaml` (New + > Blueprint). It creates the PostgreSQL database and the web service. `CORS_ORIGIN` is set to `https://isaacobichukwu-bit.github.io`.
 
-AI 
-1.AI LOG:Explained the Render errors ("render.yaml not found", "Cannot find module") and told me how to fix them(Gemini)
+##AI contribution
+1.AI LOG:
+Explained the Render errors ("render.yaml not found", "Cannot find module") and told me how to fix them(Gemini)
 What I contributed:Read the logs fixed the uploads and redeployed
-2.Generated the PostgreSQL schema,login with bcrypt/JWT and admin routes
+
+2.Generated the PostgreSQL schema,login with bcrypt/JWT and admin routes(grokai)
 What I contributed: Uploaded it on Github Pages
 
 Reflection
