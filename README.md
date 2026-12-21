@@ -1,4 +1,4 @@
-# GridWatch GH - Backend API
+ GridWatch GH - Backend API
 
 CS3139 Web Technologies End of Semester Project - Question 1: Community Power Outage Log & Backup Planner.
 
@@ -13,12 +13,9 @@ GridWatch GH lets people in Ghana report power outages in their area, confirm re
 
 Note: the backend is on Render's free plan, so the first request after it has been idle can take up to a minute while the server wakes up.
 
-Login Details
-
-| Role | Email | Password |
-|------|-------|----------|
-| User | testuser@example.com | password123 |
-| Admin | admin@gridwatch.com | Admin@123 |
+Login Details 
+ User-testuser@example.com - password123 
+ Adminn - admin@gridwatch.com - Admin@123 
 
 Features
  1. Accounts & Location Profiles
@@ -65,5 +62,13 @@ Files
 
 Deployed on Render using `render.yaml` (New + > Blueprint). It creates the PostgreSQL database and the web service. `CORS_ORIGIN` is set to `https://isaacobichukwu-bit.github.io`.
 
+AI 
+1.AI LOG:Explained the Render errors ("render.yaml not found", "Cannot find module") and told me how to fix them(Gemini)
+What I contributed:Read the logs fixed the uploads and redeployed
+2.Generated the PostgreSQL schema,login with bcrypt/JWT and admin routes
+What I contributed: Uploaded it on Github Pages
 
-**Reflection:** (write 2–3 sentences in your own words about a bug you fixed or a decision you made, e.g. the Render deployment error caused by missing folders on GitHub, or why users can only confirm reports in their own area)
+Reflection
+1. Render deployment error caused by missing folders on GitHub
+2. The API address didn't match
+3. The frontend codes kept crashing
