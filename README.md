@@ -7,7 +7,7 @@ GridWatch GH lets people in Ghana report power outages in their area, confirm re
  Links
 
 - Live website: https://isaacobichukwu-bit.github.io/gridwatch-web/
-- Backend API: https://gridwatch-api.onrender.com
+- Backend API: https://gridwatch-api-f8q0.onrender.com
 - Frontend repo: https://github.com/isaacobichukwu-bit/gridwatch-web
 - Backend repo: https://github.com/isaacobichukwu-bit/gridwatch-api
 
